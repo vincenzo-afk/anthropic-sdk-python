@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.122.1 (2026-08-14)
+
+Full Changelog: [v0.122.0...v0.122.1](https://github.com/anthropics/anthropic-sdk-python/compare/v0.122.0...v0.122.1)
+
+### Bug Fixes
+
+* **api:** remove unsupported mid_conv_system content block ([6f15b8d](https://github.com/anthropics/anthropic-sdk-python/commit/6f15b8d6018247b48d826b814c1a2e6bd6af71e8))
+
 ## 0.122.0 (2026-08-13)
 
 Full Changelog: [v0.121.0...v0.122.0](https://github.com/anthropics/anthropic-sdk-python/compare/v0.121.0...v0.122.0)
